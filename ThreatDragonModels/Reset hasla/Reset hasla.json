@@ -43,6 +43,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -126,7 +127,6 @@
               ]
             },
             "id": "2254fe32-be85-4aff-b2ce-19bdb48d7c2b",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Użytkownik",
@@ -141,8 +141,8 @@
           },
           {
             "position": {
-              "x": 1130,
-              "y": 270
+              "x": 1190,
+              "y": 180
             },
             "size": {
               "width": 120,
@@ -163,6 +163,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -246,7 +247,6 @@
               ]
             },
             "id": "8d3d3fc3-93a8-491c-941e-027f1d395b8d",
-            "zIndex": 2,
             "data": {
               "type": "tm.Store",
               "name": "Baza danych użytkowników",
@@ -284,6 +284,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -367,7 +368,6 @@
               ]
             },
             "id": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
-            "zIndex": 3,
             "data": {
               "type": "tm.Process",
               "name": "Backend",
@@ -404,6 +404,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -487,7 +488,6 @@
               ]
             },
             "id": "6804b253-31a1-42d0-bf0d-3dae78aa425c",
-            "zIndex": 4,
             "data": {
               "type": "tm.Process",
               "name": "Frontend",
@@ -621,7 +621,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Zmiana informacji w bazie danych o haśle użytkownika",
+              "name": "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -635,7 +635,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Zmiana informacji w bazie danych o haśle użytkownika"
+              "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu"
             ],
             "id": "af76f51a-8a0f-42c0-91b6-6c3a2ad71d8a",
             "source": {
@@ -649,11 +649,15 @@
             "vertices": [
               {
                 "x": 980,
-                "y": 210
+                "y": 160
               },
               {
-                "x": 1140,
+                "x": 1020,
                 "y": 160
+              },
+              {
+                "x": 1130,
+                "y": 190
               }
             ]
           },
@@ -702,7 +706,12 @@
               "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
               "port": "d2756213-27fe-4484-853d-89b20a603736"
             },
-            "vertices": []
+            "vertices": [
+              {
+                "x": 790,
+                "y": 360
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -755,8 +764,8 @@
                 "y": 600
               },
               {
-                "x": 250,
-                "y": 600
+                "x": 270,
+                "y": 560
               },
               {
                 "x": 190,
@@ -767,7 +776,7 @@
           {
             "position": {
               "x": 740,
-              "y": 430
+              "y": 410
             },
             "size": {
               "width": 60,
@@ -785,6 +794,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -868,7 +878,6 @@
               ]
             },
             "id": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
-            "zIndex": 11,
             "data": {
               "type": "tm.Process",
               "name": "System uwierzytelniania wieloskładnikowego",
@@ -904,7 +913,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Odpowiedź użytkownika",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -918,7 +927,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Odpowiedź użytkownika"
             ],
             "id": "a289df56-64e3-4608-8115-437b1ac89b59",
             "source": {
@@ -928,7 +937,17 @@
             "target": {
               "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
               "port": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
-            }
+            },
+            "vertices": [
+              {
+                "x": 350,
+                "y": 410
+              },
+              {
+                "x": 480,
+                "y": 510
+              }
+            ]
           }
         ]
       }
