@@ -24,7 +24,7 @@
         "cells": [
           {
             "position": {
-              "x": 780,
+              "x": 210,
               "y": 210
             },
             "size": {
@@ -141,8 +141,8 @@
           },
           {
             "position": {
-              "x": 390,
-              "y": 210
+              "x": 1100,
+              "y": 360
             },
             "size": {
               "width": 120,
@@ -150,7 +150,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Baza danych"
+                "text": "Baza danych użytkowników"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -249,7 +249,7 @@
             "zIndex": 2,
             "data": {
               "type": "tm.Store",
-              "name": "Baza danych",
+              "name": "Baza danych użytkowników",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -261,13 +261,619 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 760,
+              "y": 180
             },
-            "tools": {
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Backend"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
               "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
+                {
+                  "group": "top",
+                  "id": "d2756213-27fe-4484-853d-89b20a603736"
+                },
+                {
+                  "group": "right",
+                  "id": "5518787e-1c32-4512-a2ef-5a425db77e20"
+                },
+                {
+                  "group": "bottom",
+                  "id": "adb982a3-93c6-4eca-a2d5-d1548a73b363"
+                },
+                {
+                  "group": "left",
+                  "id": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+                }
+              ]
+            },
+            "id": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+            "zIndex": 3,
+            "data": {
+              "type": "tm.Process",
+              "name": "Backend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 520,
+              "y": 320
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Frontend"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "d2756213-27fe-4484-853d-89b20a603736"
+                },
+                {
+                  "group": "right",
+                  "id": "5518787e-1c32-4512-a2ef-5a425db77e20"
+                },
+                {
+                  "group": "bottom",
+                  "id": "adb982a3-93c6-4eca-a2d5-d1548a73b363"
+                },
+                {
+                  "group": "left",
+                  "id": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+                }
+              ]
+            },
+            "id": "6804b253-31a1-42d0-bf0d-3dae78aa425c",
+            "zIndex": 4,
+            "data": {
+              "type": "tm.Process",
+              "name": "Frontend",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Zapytanie użytkownika o zmianę hasła",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Zapytanie użytkownika o zmianę hasła"
+            ],
+            "id": "501563b4-5ce2-4919-bf66-fd1d5211cf96",
+            "source": {
+              "x": 323,
+              "y": 246
+            },
+            "target": {
+              "cell": "6804b253-31a1-42d0-bf0d-3dae78aa425c",
+              "port": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Przekazanie zapytania o zmianę hasła",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Przekazanie zapytania o zmianę hasła"
+            ],
+            "id": "74b4fa6b-b835-4269-85f0-a0e20d269cbf",
+            "source": {
+              "x": 580,
+              "y": 343
+            },
+            "target": {
+              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+              "port": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+            },
+            "vertices": [
+              {
+                "x": 680,
+                "y": 270
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Zmiana informacji w bazie danych o haśle użytkownika",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Zmiana informacji w bazie danych o haśle użytkownika"
+            ],
+            "id": "af76f51a-8a0f-42c0-91b6-6c3a2ad71d8a",
+            "source": {
+              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+              "port": "5518787e-1c32-4512-a2ef-5a425db77e20"
+            },
+            "target": {
+              "cell": "8d3d3fc3-93a8-491c-941e-027f1d395b8d",
+              "port": "291f02fa-cb10-4640-b8da-58aae54e5318"
+            },
+            "vertices": [
+              {
+                "x": 980,
+                "y": 210
+              },
+              {
+                "x": 1140,
+                "y": 160
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              ""
+            ],
+            "id": "afcffcf8-6ea8-4c00-880b-bea8a150b684",
+            "source": {
+              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+              "port": "adb982a3-93c6-4eca-a2d5-d1548a73b363"
+            },
+            "target": {
+              "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
+              "port": "d2756213-27fe-4484-853d-89b20a603736"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "b9351877-bc8e-465b-9579-03819e72aec6",
+            "source": {
+              "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
+              "port": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+            },
+            "target": {
+              "cell": "2254fe32-be85-4aff-b2ce-19bdb48d7c2b",
+              "port": "682953d2-9b21-400c-ab1d-7a1ae069ed10"
+            },
+            "vertices": [
+              {
+                "x": 410,
+                "y": 480
+              }
+            ]
+          },
+          {
+            "position": {
+              "x": 820,
+              "y": 430
+            },
+            "size": {
+              "width": 60,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "System uwierzytelniania wieloskładnikowego"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "process",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "d2756213-27fe-4484-853d-89b20a603736"
+                },
+                {
+                  "group": "right",
+                  "id": "5518787e-1c32-4512-a2ef-5a425db77e20"
+                },
+                {
+                  "group": "bottom",
+                  "id": "adb982a3-93c6-4eca-a2d5-d1548a73b363"
+                },
+                {
+                  "group": "left",
+                  "id": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
+                }
+              ]
+            },
+            "id": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
+            "zIndex": 11,
+            "data": {
+              "type": "tm.Process",
+              "name": "System uwierzytelniania wieloskładnikowego",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "handlesCardPayment": false,
+              "handlesGoodsOrServices": false,
+              "isWebApplication": false,
+              "privilegeLevel": "",
+              "threats": []
             }
           }
         ]
