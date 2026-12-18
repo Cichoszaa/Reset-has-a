@@ -24,8 +24,46 @@
         "cells": [
           {
             "position": {
-              "x": 210,
-              "y": 210
+              "x": 490,
+              "y": 40
+            },
+            "size": {
+              "width": 870,
+              "height": 540
+            },
+            "attrs": {
+              "label": {
+                "text": "Trust Boundary"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trust Boundary",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "501563b4-5ce2-4919-bf66-fd1d5211cf96",
+                "74b4fa6b-b835-4269-85f0-a0e20d269cbf",
+                "b9351877-bc8e-465b-9579-03819e72aec6",
+                "a289df56-64e3-4608-8115-437b1ac89b59"
+              ],
+              "containedElements": [
+                "8d3d3fc3-93a8-491c-941e-027f1d395b8d",
+                "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+                "6804b253-31a1-42d0-bf0d-3dae78aa425c",
+                "4b53ee53-0092-41a5-9ab7-346517c4d8d5"
+              ]
+            }
+          },
+          {
+            "position": {
+              "x": 220,
+              "y": 140
             },
             "size": {
               "width": 112.5,
@@ -141,8 +179,8 @@
           },
           {
             "position": {
-              "x": 1190,
-              "y": 180
+              "x": 1200,
+              "y": 110
             },
             "size": {
               "width": 120,
@@ -150,7 +188,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Baza danych"
+                "text": "Baza danych użytkowników"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -265,8 +303,8 @@
           },
           {
             "position": {
-              "x": 760,
-              "y": 180
+              "x": 770,
+              "y": 110
             },
             "size": {
               "width": 60,
@@ -385,8 +423,8 @@
           },
           {
             "position": {
-              "x": 520,
-              "y": 320
+              "x": 530,
+              "y": 250
             },
             "size": {
               "width": 60,
@@ -534,15 +572,17 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee"
+              ]
             },
             "labels": [
               "Zapytanie użytkownika o zmianę hasła"
             ],
             "id": "501563b4-5ce2-4919-bf66-fd1d5211cf96",
             "source": {
-              "x": 323,
-              "y": 246
+              "x": 333,
+              "y": 176
             },
             "target": {
               "cell": "6804b253-31a1-42d0-bf0d-3dae78aa425c",
@@ -580,15 +620,17 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee"
+              ]
             },
             "labels": [
               "Przekazanie zapytania o zmianę hasła"
             ],
             "id": "74b4fa6b-b835-4269-85f0-a0e20d269cbf",
             "source": {
-              "x": 580,
-              "y": 343
+              "x": 590,
+              "y": 273
             },
             "target": {
               "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
@@ -596,8 +638,8 @@
             },
             "vertices": [
               {
-                "x": 680,
-                "y": 270
+                "x": 690,
+                "y": 200
               }
             ]
           },
@@ -648,16 +690,16 @@
             },
             "vertices": [
               {
-                "x": 980,
-                "y": 160
+                "x": 990,
+                "y": 90
               },
               {
-                "x": 1020,
-                "y": 160
+                "x": 1030,
+                "y": 90
               },
               {
-                "x": 1130,
-                "y": 190
+                "x": 1140,
+                "y": 120
               }
             ]
           },
@@ -692,7 +734,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee"
+              ]
             },
             "labels": [
               "Token uwierzytelniający"
@@ -708,23 +752,70 @@
             },
             "vertices": [
               {
-                "x": 590,
-                "y": 600
+                "x": 600,
+                "y": 530
               },
               {
-                "x": 270,
-                "y": 560
+                "x": 280,
+                "y": 490
               },
               {
-                "x": 190,
-                "y": 460
+                "x": 200,
+                "y": 390
               }
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Przekazanie informacji o próbie zmiany hasła",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Przekazanie informacji o próbie zmiany hasła"
+            ],
+            "id": "61da7e89-5295-4d7f-ae67-410bc9cf7b23",
+            "source": {
+              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+              "port": "adb982a3-93c6-4eca-a2d5-d1548a73b363"
+            },
+            "target": {
+              "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
+              "port": "d2756213-27fe-4484-853d-89b20a603736"
+            },
+            "vertices": []
+          },
+          {
             "position": {
-              "x": 740,
-              "y": 410
+              "x": 750,
+              "y": 340
             },
             "size": {
               "width": 60,
@@ -872,15 +963,17 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee"
+              ]
             },
             "labels": [
               "Odpowiedź użytkownika"
             ],
             "id": "a289df56-64e3-4608-8115-437b1ac89b59",
             "source": {
-              "x": 270,
-              "y": 280
+              "x": 280,
+              "y": 210
             },
             "target": {
               "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
@@ -888,12 +981,12 @@
             },
             "vertices": [
               {
-                "x": 350,
-                "y": 410
+                "x": 360,
+                "y": 340
               },
               {
-                "x": 480,
-                "y": 510
+                "x": 490,
+                "y": 440
               }
             ]
           }
