@@ -141,8 +141,8 @@
           },
           {
             "position": {
-              "x": 1100,
-              "y": 360
+              "x": 1130,
+              "y": 270
             },
             "size": {
               "width": 120,
@@ -150,7 +150,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Baza danych użytkowników"
+                "text": "Baza danych"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -724,8 +724,8 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
-              "description": "",
+              "name": "Token uwierzytelniający",
+              "description": "Co byś zrobił?",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
@@ -738,7 +738,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Token uwierzytelniający"
             ],
             "id": "b9351877-bc8e-465b-9579-03819e72aec6",
             "source": {
@@ -751,14 +751,22 @@
             },
             "vertices": [
               {
-                "x": 410,
-                "y": 480
+                "x": 590,
+                "y": 600
+              },
+              {
+                "x": 250,
+                "y": 600
+              },
+              {
+                "x": 190,
+                "y": 460
               }
             ]
           },
           {
             "position": {
-              "x": 820,
+              "x": 740,
               "y": 430
             },
             "size": {
@@ -874,6 +882,52 @@
               "isWebApplication": false,
               "privilegeLevel": "",
               "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 12,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data Flow",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Data Flow"
+            ],
+            "id": "a289df56-64e3-4608-8115-437b1ac89b59",
+            "source": {
+              "x": 270,
+              "y": 280
+            },
+            "target": {
+              "cell": "4b53ee53-0092-41a5-9ab7-346517c4d8d5",
+              "port": "905e9c0c-b477-4dcc-9fe9-ffba1e08db89"
             }
           }
         ]
