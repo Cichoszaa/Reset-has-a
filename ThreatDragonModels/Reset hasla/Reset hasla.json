@@ -38,8 +38,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee",
             "zIndex": -1,
+            "id": "2af49b97-4dd8-4e8f-8450-eb4fa4a03bee",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary",
@@ -179,8 +179,8 @@
           },
           {
             "position": {
-              "x": 1200,
-              "y": 110
+              "x": 1060,
+              "y": 150
             },
             "size": {
               "width": 120,
@@ -663,66 +663,6 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "isBidirectional": false,
-              "isEncrypted": false,
-              "isPublicNetwork": false,
-              "protocol": "",
-              "threats": [],
-              "trustBoundaryIds": []
-            },
-            "labels": [
-              "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu"
-            ],
-            "id": "af76f51a-8a0f-42c0-91b6-6c3a2ad71d8a",
-            "source": {
-              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
-              "port": "5518787e-1c32-4512-a2ef-5a425db77e20"
-            },
-            "target": {
-              "cell": "8d3d3fc3-93a8-491c-941e-027f1d395b8d",
-              "port": "291f02fa-cb10-4640-b8da-58aae54e5318"
-            },
-            "vertices": [
-              {
-                "x": 990,
-                "y": 90
-              },
-              {
-                "x": 1030,
-                "y": 90
-              },
-              {
-                "x": 1140,
-                "y": 120
-              }
-            ]
-          },
-          {
-            "shape": "flow",
-            "attrs": {
-              "line": {
-                "stroke": "#333333",
-                "targetMarker": {
-                  "name": "block"
-                },
-                "sourceMarker": {
-                  "name": ""
-                },
-                "strokeDasharray": null
-              }
-            },
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Flow",
               "name": "Token uwierzytelniający",
               "description": "Co byś zrobił?",
               "outOfScope": false,
@@ -987,6 +927,66 @@
               {
                 "x": 490,
                 "y": 440
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 13,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu",
+              "description": "",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Zmiana informacji w bazie danych o haśle użytkownika, po wcześniejszym sprawdzeniu tokenu"
+            ],
+            "id": "af76f51a-8a0f-42c0-91b6-6c3a2ad71d8a",
+            "source": {
+              "cell": "73efeb62-98a3-4ebd-b6ed-ac3abb3dbb6d",
+              "port": "5518787e-1c32-4512-a2ef-5a425db77e20"
+            },
+            "target": {
+              "cell": "8d3d3fc3-93a8-491c-941e-027f1d395b8d",
+              "port": "e38b8bbc-de7a-4984-91ea-927f3c186441"
+            },
+            "vertices": [
+              {
+                "x": 990,
+                "y": 90
+              },
+              {
+                "x": 1030,
+                "y": 90
+              },
+              {
+                "x": 1090,
+                "y": 120
               }
             ]
           }
